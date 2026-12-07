@@ -12,16 +12,14 @@ Money laundering remains a critical challenge for financial systems because of t
 **Repository Structure**
 
 ```text
-aml-network-resilience-analysis/
+project/
 ├── notebooks/
-│   ├── 0_graph_construction.ipynb                # Directed financial transaction graph construction and visualization
-│   ├── 1_social_network_analysis.ipynb           # Degree, betweenness, closeness, PageRank and network properties
-│   └── 2_network_resilience_analysis.ipynb       # Random and targeted node removal, LCC and fragmentation
+│   ├── centrality_analysis.ipynb          # Directed transaction graph construction and centrality measures
+│   ├── resilience_analysis.ipynb          # Random and targeted node removal, LCC and fragmentation     
 ├── utils/
-│   ├── functions.py                              # graph-construction, network metrics, …
-│   ├── imports.py                                # Shared imports and plotting configurations and styling
-│   └── resilience.py                             # LCC, resilience functions
-├── plots/                                        # Output figures 
+│   ├── environment.yml                    # libraries required
+│   └── License                             
+├── plots/                                 # Output figures 
 └── README.md
 ```
 
